@@ -1,31 +1,38 @@
-# Aplikasi Penggajian (Python CLI)
+# Python Payroll CLI
 
-Aplikasi berbasis terminal (CLI) sederhana menggunakan Python dan SQLite untuk membantu mencatat data karyawan, menghitung gaji bulanan, serta membuat slip gaji. Proyek ini dibuat untuk tugas mata kuliah **Algoritma dan Pemrograman**.
+A terminal-based payroll application built with **Python** and **SQLite** for **Algorithms and Programming** coursework. It manages employee records, allowances, deductions, monthly payroll calculation, and payslip output.
 
-## Fitur
+## Key Features
 
-- **Manajemen Karyawan:** Tambah, ubah, hapus, dan filter data karyawan.
-- **Tunjangan & Potongan:** Kelola daftar tunjangan dan potongan, lalu tetapkan ke masing-masing karyawan.
-- **Perhitungan & Riwayat Gaji:** Menghitung total gaji berdasarkan komponen yang aktif, melihat riwayat pembayaran, serta memproses status transfer tertunda.
-- **Slip Gaji & Notifikasi:** Pembuatan slip gaji PDF dan pengiriman email (sesuai konfigurasi lokal di folder `gaji/`).
-- **Inisialisasi Otomatis:** Database SQLite dibuat dan diisi data contoh (`seed.py`) secara otomatis saat pertama kali dijalankan, lengkap dengan menu reset database.
+- **Employee Management:** Create, filter, update, and delete employee records.
+- **Allowances & Deductions:** Manage reusable allowance (`tunjangan`) and deduction (`potongan`) entries and assign them per employee.
+- **Payroll & History:** Calculate monthly totals from active components, review payroll history, and process pending transfer statuses.
+- **Payslip & Email Utilities:** Includes local PDF payslip generation and email dispatch modules under `gaji/`.
+- **Automatic Database Setup:** Initializes SQLite tables and loads sample records (`seed.py`) on first run, with a built-in database reset option.
 
-## Struktur Folder
+## Project Structure
 
 ```text
-├── main.py          # Menu utama aplikasi terminal
-├── db.py            # Koneksi dan pembuatan tabel SQLite
-├── seed.py          # Data contoh awal
-├── karyawan/        # Fitur CRUD data karyawan
-├── tunjangan/       # Fitur kelola & penetapan tunjangan
-├── potongan/        # Fitur kelola & penetapan potongan
-└── gaji/            # Perhitungan gaji, slip PDF, dan pengiriman email
+├── main.py          # Interactive CLI menu entry point
+├── db.py            # SQLite connection and schema initialization
+├── seed.py          # Initial sample data seeder
+├── karyawan/        # Employee CRUD modules
+├── tunjangan/       # Allowance CRUD and assignment
+├── potongan/        # Deduction CRUD and assignment
+└── gaji/            # Payroll creation, history, PDF payslip, and email utilities
 ```
 
-## Cara Menjalankan
+## Quick Start
 
-Pastikan Python 3 sudah terpasang, lalu jalankan dari direktori utama repositori:
+Ensure Python 3 is installed, then run from the repository root:
 
 ```bash
 python main.py
 ```
+
+<details>
+<summary>Ringkasan Bahasa Indonesia</summary>
+
+Aplikasi terminal (CLI) sederhana dengan Python dan SQLite untuk tugas mata kuliah Algoritma dan Pemrograman—mencakup CRUD karyawan, tunjangan, potongan, perhitungan & riwayat gaji, pembuatan slip PDF, serta inisialisasi database otomatis.
+
+</details>
